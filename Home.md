@@ -8,6 +8,8 @@ The image below shows the core MLib classes and intrfaces that should be used to
 
 2) Use an instance of [IThemeInfos](https://github.com/Dirkster99/MLib/blob/master/source/Components/MLib/Interfaces/IThemeInfos.cs) to manage a collections of themes and an [IThemeInfo](https://github.com/Dirkster99/MLib/blob/master/source/Components/MLib/Interfaces/IThemeInfo.cs) instance to manage all resource that are associated to one theme.
 
+Review the sample programs to better understand these or create an issue if you have a question.
+
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/MLib/InterfaceClasses.png)
 
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/MLib/InterfaceClasses1.png)
